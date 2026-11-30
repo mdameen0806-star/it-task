@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    body{
+        background-color: #eaf0f6;
+    }
+    main{
+        background-color: #fff;
+        margin: 200px;
+        border-radius: 10px;
+        padding: 70px;
+    }
+
+
+h1{
+    text-align: center;
+    color: darkblue;
+}
+
+h2{
+    color: darkblue;
+    border-bottom: 2px solid rgb(149,149,231)
+}
+
+input[type="text"],input[type="email"],input[type="number"],input[type="date"]{
+    height: 30px;
+    width: 950px;
+    border-radius: 10px;
+}
+input[type="file"]{
+    border: solid black 1px;
+}
+select{
+    height: 30px;
+    width: 950px;
+    border-radius: 10px;
+}
+textarea{
+    height: 100px;
+    width: 950px;
+    border-radius: 10px;
+}
+input[type="file"]{
+    height: 30px;
+    width: 950px;
+    border-radius: 10px;
+    padding:10px;   
+}
+
+button{
+    background-color: blue;
+    border-color: black;
+    border-radius: 10px;
+    text-align: center;
+    color: aliceblue;
+    padding:10px;
+}
+
+hr{
+    color: aqua;
+}
+
+button[class="bite"]{
+    background-color: grey;
+    border-radius: 3px;
+
+}
+
+
+
+
+</style>
+
+</head>
+<body>
+ <main>
+    <form>
+    
+        <h1>IT Course Admission Form</h1>
+    
+        <br>
+    
+        <h2>1.Personal information</h2>
+
+        <b><label>Full Name</label></b>
+        <br>
+        <input type="text" placeholder="Enter your name ">
+    
+        <br>
+        <br>
+        <b><label>Email Address</label></b>
+        <br>
+        <input type="email" placeholder="Enter your email">
+    
+        <br>
+        <br>
+    
+        <b><label>Mobile Number</label></b>
+        <br>
+        <input type="number" placeholder="Enter 10 digit mobile number">
+    
+        <br>
+        <br>
+    
+        <b><label>Date of Birth</label></b>
+        <br>
+        <input type="date">
+    
+        <br>
+        <br>
+    
+        <b><label>Gender</label> </b>
+        <br>
+        <input type="radio" name="cash">Male
+        <input type="radio" name="cash">Femail
+        <input type="radio" name="cash">other
+    
+        <br>
+        <br>
+    
+        <b><label>Uplod Profile photo</label></b>
+        <br> <br>
+    
+        <input type="file">
+    
+        <br><br>
+    
+        <h2>2.Education Details</h2>
+    
+        <b><label>Higher Qualification</label></b>
+    
+        <br>
+    
+        <select>
+            <option>select qualification</option>
+            <option>10th</option>
+            <option>12th</option>
+            <option>Diploma</option>
+            <option>UG</option>
+            <option>PG</option>
+        </select>
+    
+        <br>
+        <br>
+    
+    
+        <b><label>Collage</label></b>
+        <br>
+        <input type="text" placeholder="Enter collage name">
+    
+        <br><br>
+    
+        <b><label>Year of Passing </label></b>
+        <br>
+        <input type="text">
+    
+        <br><br>
+    
+        <b><label>Percentage</label></b>
+        <br>
+        <input type="text" placeholder="Enter Percentage">
+    
+        <br><br>
+    
+        <h2>3.course Details</h2>
+        
+        <b><label>Select course</label></b>
+        <br>
+        <select>
+            <option>choose a course</option>
+            <option>java full stack</option>
+            <option>python full stack</option>
+            <option>Data science</option>
+            <option>Data Analytics</option>
+        </select>
+    
+        <br><br>
+    
+        <b><label>Select course</label></b>
+        <br>
+        <input type="text" placeholder="Choose a Course">
+        <br><br>
+    
+        <b><label>Preferred Batch</label></b>
+        <br>
+        <input type="radio" name="cash"> Weekday
+        <input type="radio" name="cash"> Weekend
+    
+        <br><br>
+    
+        <b><label>Learning Mode</label></b>
+        <br>
+        <input type="radio" name="cash"> online
+        <input type="radio" name="cash"> offline
+    
+        <br><br>
+    
+        <b><label>Technical Skills Known</label></b>
+        <br>
+        <input type="checkbox"> HTML
+        <input type="checkbox"> CSS
+        <input type="checkbox"> java
+        <input type="checkbox"> python
+    
+        <br><br>
+    
+        <h2>4.Additional Information</h2>
+    
+        <b><label>Address</label></b>
+        <br>
+        <textarea name="" id="" rows="5" cols="50">Enter your address</textarea>
+    
+        <br><br>
+    
+        <b><label>Why do wants to join this Course</label></b>
+        <br>
+        <textarea name="" id="" rows="5" cols="50">Write a file lines...</textarea>
+    
+        <br><br>
+    
+        <b><label>Uplod Resume (PDF)</label></b>
+        <br>
+        <br>
+        <input type="file">
+    
+        <br><br>
+        <input type="checkbox"> I agree to terms and conditions
+    
+        <br><br>
+    
+        <button class="but">
+            Submit Application
+        </button>
+    
+        <button class="bite">Reset Form</button>
+    </form>
+ </main>
+</body>
+</html>
